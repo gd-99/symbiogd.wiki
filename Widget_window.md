@@ -23,7 +23,7 @@ Options
 * _string_ **title** : the window's title
 * _string|[Webos.Icon](Library_icon)_ **icon** : the window's icon
 * _number_ **width** : the window's width
-* _number_ **height** : teh window's height
+* _number_ **height** : the window's height
 * _boolean_ **closeable** : true if the window cannot be closed by the user
 * _boolean_ **maximizable** : true if the window cannot be maximizedby the user
 * _boolean_ **hideable** : true if the window cannot be hidden by the user
